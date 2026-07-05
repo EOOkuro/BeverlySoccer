@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Beverly FC — Beverly's Football Club</title>
+  <title>Beverly — Beverly's Football Club</title>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -75,30 +75,6 @@
       letter-spacing: 0.5px;
     }
 
-    .nav-right {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .lang-toggle {
-      background: transparent;
-      border: 1px solid var(--white);
-      color: var(--white);
-      padding: 4px 10px;
-      border-radius: 4px;
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s;
-      font-family: 'DM Mono', monospace;
-      letter-spacing: 0.5px;
-    }
-    .lang-toggle:hover {
-      background: var(--white);
-      color: var(--black);
-    }
-
     .nav-cta {
       background: var(--white);
       color: var(--black);
@@ -116,7 +92,7 @@
       color: var(--white);
     }
 
-    /* HERO — Black & White gradient */
+    /* HERO */
     .hero {
       min-height: 100vh;
       display: flex;
@@ -126,8 +102,7 @@
       text-align: center;
       padding: 120px 24px 80px;
       position: relative;
-      background:
-        linear-gradient(160deg, rgba(0,0,0,1) 0%, rgba(26,26,26,1) 100%);
+      background: linear-gradient(160deg, rgba(0,0,0,1) 0%, rgba(26,26,26,1) 100%);
       border-bottom: 4px solid var(--white);
     }
 
@@ -276,7 +251,7 @@
       line-height: 1.6;
     }
 
-    /* SIGNUP — Black & White */
+    /* SIGNUP */
     .signup-section {
       background: var(--dark);
       padding: 80px 24px;
@@ -334,7 +309,7 @@
     .signup-form-side .section-label { color: var(--gray-light); }
     .signup-form-side .section-title { font-size: clamp(32px, 5vw, 48px); }
 
-    /* LEAGUE BAND — Black & White */
+    /* LEAGUE BAND */
     .league-band {
       background: var(--gray-dark);
       border-top: 1px solid var(--white);
@@ -442,49 +417,43 @@
     <div class="nav-left">
       <div class="crest-icon">⚽</div>
       <div>
-        <div class="nav-name" data-i18n="navName">Beverly FC</div>
-        <div class="nav-league" data-i18n="navLeague">OutSouth League · Chicago</div>
+        <div class="nav-name">Beverly</div>
+        <div class="nav-league">OutSouth League · Chicago</div>
       </div>
     </div>
-    <div class="nav-right">
-      <button class="lang-toggle" id="langToggle">ES</button>
-      <a href="#register" class="nav-cta" data-i18n="navCta">Register Now</a>
-    </div>
+    <a href="#register" class="nav-cta">Register Now</a>
   </nav>
 
   <!-- HERO -->
   <section class="hero">
-    <div class="hero-eyebrow" data-i18n="heroEyebrow">Beverly · Chicago South Side</div>
+    <div class="hero-eyebrow">Beverly · Chicago South Side</div>
     <h1 class="hero-title">
-      <span data-i18n="heroTitleSpan">Beverly's</span>
-      <span data-i18n="heroTitleSpan2">Football Club</span>
+      Beverly's
+      <span>Football Club</span>
     </h1>
-    <p class="hero-sub" data-i18n="heroSub">Men's, women's, and youth soccer rooted in Beverly. Everyone welcome. No experience necessary.</p>
+    <p class="hero-sub">
+      Youth and adult soccer rooted in Beverly. Everyone welcome. No experience necessary.
+    </p>
     <div class="hero-actions">
-      <a href="#register" class="btn-primary" data-i18n="heroBtn1">Register Your Child</a>
-      <a href="#teams" class="btn-outline" data-i18n="heroBtn2">Our Teams</a>
+      <a href="#register" class="btn-primary">Register Your Child</a>
+      <a href="#teams" class="btn-outline">Our Teams</a>
     </div>
   </section>
 
   <!-- TEAMS -->
   <section class="section" id="teams">
-    <div class="section-label" data-i18n="sectionLabel">The Club</div>
-    <h2 class="section-title" data-i18n="sectionTitle">Three Teams.<br><span>One Community.</span></h2>
+    <div class="section-label">The Club</div>
+    <h2 class="section-title">Two Teams.<br><span>One Community.</span></h2>
     <div class="teams-grid">
       <div class="team-card">
-        <div class="team-badge" data-i18n="team1Badge">MEN'S FIRST TEAM</div>
-        <div class="team-name" data-i18n="team1Name">Beverly FC</div>
-        <p class="team-desc" data-i18n="team1Desc">Competing in the OutSouth League — Chicago's premier grassroots adult soccer competition on the South Side.</p>
+        <div class="team-badge">ADULT TEAM</div>
+        <div class="team-name">Beverly</div>
+        <p class="team-desc">Competing in the OutSouth League. Open to all genders — everyone is welcome to play.</p>
       </div>
       <div class="team-card">
-        <div class="team-badge" data-i18n="team2Badge">WOMEN'S TEAM</div>
-        <div class="team-name" data-i18n="team2Name">Beverly FC Femenil</div>
-        <p class="team-desc" data-i18n="team2Desc">Women's competitive play in the OutSouth League. Open to players of all experience levels from Beverly and surrounding neighborhoods.</p>
-      </div>
-      <div class="team-card">
-        <div class="team-badge" data-i18n="team3Badge">YOUTH · AGES 4–17</div>
-        <div class="team-name" data-i18n="team3Name">Beverly Academy</div>
-        <p class="team-desc" data-i18n="team3Desc">Structured training, competitive games, and real development for South Side kids. $50 for the entire summer.</p>
+        <div class="team-badge">YOUTH · AGES 4–17</div>
+        <div class="team-name">Beverly Academy</div>
+        <p class="team-desc">Structured training, competitive games, and real development for South Side kids. $50 for the entire summer.</p>
       </div>
     </div>
   </section>
@@ -496,163 +465,49 @@
     <div class="signup-inner">
       <div>
         <div class="signup-price">$50</div>
-        <div class="signup-price-label" data-i18n="signupPriceLabel">FOR THE ENTIRE SUMMER</div>
+        <div class="signup-price-label">FOR THE ENTIRE SUMMER</div>
         <ul class="includes-list">
-          <li data-i18n="list1">2 practice sessions per week</li>
-          <li data-i18n="list2">Weekend games</li>
-          <li data-i18n="list3">Full uniform included</li>
-          <li data-i18n="list4">Practice shirt included</li>
-          <li data-i18n="list5">Ages 4–17 · All skill levels</li>
-          <li data-i18n="list6">No experience necessary</li>
+          <li>2 practice sessions per week</li>
+          <li>Weekend games</li>
+          <li>Full uniform included</li>
+          <li>Practice shirt included</li>
+          <li>Ages 4–17 · All skill levels</li>
+          <li>No experience necessary</li>
         </ul>
       </div>
       <div class="signup-form-side">
-        <div class="section-label" data-i18n="signupLabel">Youth Program</div>
-        <h2 class="section-title" data-i18n="signupTitle">Register Your Child Today</h2>
-        <p style="font-size:15px; color:rgba(255,255,255,0.65); line-height:1.7; margin-bottom:32px;" data-i18n="signupDesc">
-          Spots are limited. Beverly FC is building the next generation of South Side footballers — give your child a real team, a real kit, and a real community this summer.
+        <div class="section-label">Youth Program</div>
+        <h2 class="section-title">Register Your Child Today</h2>
+        <p style="font-size:15px; color:rgba(255,255,255,0.65); line-height:1.7; margin-bottom:32px;">
+          Spots are limited. Beverly is building the next generation of South Side footballers — give your child a real team, a real kit, and a real community this summer.
         </p>
-        <a href="https://chicagosuperleague.com/youth" class="btn-primary" target="_blank" data-i18n="signupBtn">Sign Up at chicagosuperleague.com</a>
+        <a href="https://chicagosuperleague.com/youth" class="btn-primary" target="_blank">Sign Up at chicagosuperleague.com</a>
       </div>
     </div>
   </section>
 
   <!-- LEAGUE BAND -->
   <div class="league-band">
-    <div class="league-band-label" data-i18n="leagueLabel">Competing In</div>
-    <div class="league-band-name" data-i18n="leagueName">The OutSouth League</div>
-    <a href="https://chicagosuperleague.com/youth" class="league-band-link" target="_blank" data-i18n="leagueLink">chicagosuperleague.com →</a>
+    <div class="league-band-label">Competing In</div>
+    <div class="league-band-name">The OutSouth League</div>
+    <a href="https://chicagosuperleague.com/youth" class="league-band-link" target="_blank">chicagosuperleague.com →</a>
   </div>
 
   <!-- CONTACT -->
   <section class="contact-section">
-    <div class="section-label" data-i18n="contactLabel">Get In Touch</div>
-    <h2 class="section-title" data-i18n="contactTitle">Join <span>The Club</span></h2>
-    <p class="contact-sub" data-i18n="contactSub">Questions about youth registration, adult tryouts, or sponsorship? Reach out.</p>
+    <div class="section-label">Get In Touch</div>
+    <h2 class="section-title">Join <span>The Club</span></h2>
+    <p class="contact-sub">Questions about youth registration, adult tryouts, or sponsorship? Reach out.</p>
     <div class="contact-actions">
-      <a href="mailto:info@chicagosuperleague.com" class="btn-primary" data-i18n="contactBtn1">Email Us</a>
-      <a href="https://chicagosuperleague.com" class="btn-outline" target="_blank" data-i18n="contactBtn2">Visit League Site</a>
+      <a href="mailto:info@chicagosuperleague.com" class="btn-primary">Email Us</a>
+      <a href="https://chicagosuperleague.com" class="btn-outline" target="_blank">Visit League Site</a>
     </div>
   </section>
 
   <!-- FOOTER -->
   <footer>
-    <p data-i18n="footer">Beverly FC · Part of the OutSouth League · MegCity Futbol · Chicago, IL</p>
+    <p>Beverly · Part of the OutSouth League · MegCity Futbol · Chicago, IL</p>
   </footer>
-
-  <!-- LANGUAGE TOGGLE SCRIPT -->
-  <script>
-    (function() {
-      const translations = {
-        en: {
-          navName: 'Beverly FC',
-          navLeague: 'OutSouth League · Chicago',
-          navCta: 'Register Now',
-          heroEyebrow: 'Beverly · Chicago South Side',
-          heroTitleSpan: "Beverly's",
-          heroTitleSpan2: 'Football Club',
-          heroSub: "Men's, women's, and youth soccer rooted in Beverly. Everyone welcome. No experience necessary.",
-          heroBtn1: 'Register Your Child',
-          heroBtn2: 'Our Teams',
-          sectionLabel: 'The Club',
-          sectionTitle: 'Three Teams.<br><span>One Community.</span>',
-          team1Badge: "MEN'S FIRST TEAM",
-          team1Name: 'Beverly FC',
-          team1Desc: "Competing in the OutSouth League — Chicago's premier grassroots adult soccer competition on the South Side.",
-          team2Badge: "WOMEN'S TEAM",
-          team2Name: 'Beverly FC Femenil',
-          team2Desc: "Women's competitive play in the OutSouth League. Open to players of all experience levels from Beverly and surrounding neighborhoods.",
-          team3Badge: 'YOUTH · AGES 4–17',
-          team3Name: 'Beverly Academy',
-          team3Desc: 'Structured training, competitive games, and real development for South Side kids. $50 for the entire summer.',
-          signupPriceLabel: 'FOR THE ENTIRE SUMMER',
-          list1: '2 practice sessions per week',
-          list2: 'Weekend games',
-          list3: 'Full uniform included',
-          list4: 'Practice shirt included',
-          list5: 'Ages 4–17 · All skill levels',
-          list6: 'No experience necessary',
-          signupLabel: 'Youth Program',
-          signupTitle: 'Register Your Child Today',
-          signupDesc: 'Spots are limited. Beverly FC is building the next generation of South Side footballers — give your child a real team, a real kit, and a real community this summer.',
-          signupBtn: 'Sign Up at chicagosuperleague.com',
-          leagueLabel: 'Competing In',
-          leagueName: 'The OutSouth League',
-          leagueLink: 'chicagosuperleague.com →',
-          contactLabel: 'Get In Touch',
-          contactTitle: 'Join <span>The Club</span>',
-          contactSub: 'Questions about youth registration, adult tryouts, or sponsorship? Reach out.',
-          contactBtn1: 'Email Us',
-          contactBtn2: 'Visit League Site',
-          footer: 'Beverly FC · Part of the OutSouth League · MegCity Futbol · Chicago, IL'
-        },
-        es: {
-          navName: 'Beverly FC',
-          navLeague: 'OutSouth League · Chicago',
-          navCta: 'Inscribirse',
-          heroEyebrow: 'Beverly · Lado Sur de Chicago',
-          heroTitleSpan: 'El Club de',
-          heroTitleSpan2: 'Fútbol de Beverly',
-          heroSub: 'Fútbol masculino, femenino e infantil con raíces en Beverly. Todos son bienvenidos. No se necesita experiencia.',
-          heroBtn1: 'Inscribir a tu hijo',
-          heroBtn2: 'Nuestros Equipos',
-          sectionLabel: 'El Club',
-          sectionTitle: 'Tres Equipos.<br><span>Una Comunidad.</span>',
-          team1Badge: 'PRIMER EQUIPO MASCULINO',
-          team1Name: 'Beverly FC',
-          team1Desc: 'Compitiendo en la OutSouth League — la principal competencia de fútbol grassroots para adultos en el lado sur de Chicago.',
-          team2Badge: 'EQUIPO FEMENIL',
-          team2Name: 'Beverly FC Femenil',
-          team2Desc: 'Juego competitivo femenil en la OutSouth League. Abierto a jugadoras de todos los niveles de experiencia de Beverly y los vecindarios cercanos.',
-          team3Badge: 'INFANTIL · EDADES 4–17',
-          team3Name: 'Academia Beverly',
-          team3Desc: 'Entrenamiento estructurado, juegos competitivos y desarrollo real para los niños del lado sur. $50 por todo el verano.',
-          signupPriceLabel: 'POR TODO EL VERANO',
-          list1: '2 sesiones de práctica por semana',
-          list2: 'Juegos los fines de semana',
-          list3: 'Uniforme completo incluido',
-          list4: 'Camiseta de práctica incluida',
-          list5: 'Edades 4–17 · Todos los niveles',
-          list6: 'No se necesita experiencia',
-          signupLabel: 'Programa Juvenil',
-          signupTitle: 'Inscribe a tu hijo hoy',
-          signupDesc: 'Los lugares son limitados. Beverly FC está formando a la próxima generación de futbolistas del lado sur: dale a tu hijo un equipo real, un kit real y una comunidad real este verano.',
-          signupBtn: 'Inscribirse en chicagosuperleague.com',
-          leagueLabel: 'Compitiendo en',
-          leagueName: 'La OutSouth League',
-          leagueLink: 'chicagosuperleague.com →',
-          contactLabel: 'Contáctanos',
-          contactTitle: 'Únete a <span>El Club</span>',
-          contactSub: '¿Preguntas sobre la inscripción infantil, pruebas para adultos o patrocinios? Contáctanos.',
-          contactBtn1: 'Envíanos un correo',
-          contactBtn2: 'Visita el sitio de la liga',
-          footer: 'Beverly FC · Parte de la OutSouth League · MegCity Futbol · Chicago, IL'
-        }
-      };
-
-      let currentLang = 'en';
-
-      function setLanguage(lang) {
-        currentLang = lang;
-        const t = translations[lang];
-        document.querySelectorAll('[data-i18n]').forEach(el => {
-          const key = el.getAttribute('data-i18n');
-          if (t[key] !== undefined) {
-            el.innerHTML = t[key];
-          }
-        });
-        document.getElementById('langToggle').textContent = lang === 'en' ? 'ES' : 'EN';
-        document.documentElement.lang = lang;
-      }
-
-      document.getElementById('langToggle').addEventListener('click', function() {
-        const nextLang = currentLang === 'en' ? 'es' : 'en';
-        setLanguage(nextLang);
-      });
-
-      setLanguage('en');
-    })();
-  </script>
 
 </body>
 </html>
